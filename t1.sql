@@ -1,1 +1,3 @@
 SELECT * FROM t1;
+WHERE 1 = 1 ;
+HAVING 2 = 3;
